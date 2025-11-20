@@ -1,0 +1,47 @@
+/* Mobile / responsive adjustments */
+
+/* Safe area pour iPhone notch */
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Scrollbar masquée pour immersion */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Containers généraux */
+body, html {
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main containers */
+.container, main, .card {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Texte responsive */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+}
+
+/* Inputs / boutons pour mobile */
+input, textarea, select, button {
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+/* Vidéo pleine largeur */
+video {
+  width: 100%;
+  height: auto;
+}
+
+/* Hollowvue tweaks */
+.hollowvue-video-container {
+  height: 100vh;
+  width: 100%;
+}
